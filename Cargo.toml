@@ -67,7 +67,7 @@ version = "0.12.*"
 default-features = false
 
 [dependencies.fyi_msg]
-version = "2.7.*"
+version = "2.8.*"
 features = [ "signals" ]
 
 [profile.release]

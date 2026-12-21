@@ -59,7 +59,7 @@ argyle = "0.16.*"
 dactyl = "0.14.*"
 dowser = "0.19.*"
 html5ever = "0.40.*"
-indexmap = "2.14.*"
+indexmap = "2.15.*"
 write_atomic = "0.9.*"
 
 [dependencies.flume]

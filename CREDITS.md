@@ -1,12 +1,12 @@
 # Project Dependencies
     Package:   htminl
-    Version:   0.12.0
+    Version:   0.12.1
     Target:    x86_64-unknown-linux-gnu
-    Generated: 2026-11-13 02:38:12 UTC
+    Generated: 2026-12-25 01:45:01 UTC
 
 | Package | Version | Author(s) | License |
 | ---- | ---- | ---- | ---- |
-| [ahash](https://github.com/tkaitchuck/ahash) | 0.8.12 | [Tom Kaitchuck](mailto:tom.kaitchuck@gmail.com) | MIT OR Apache-2.0 |
+| [ahash](https://github.com/tkaitchuck/ahash) | 0.8.17 | [Tom Kaitchuck](mailto:tom.kaitchuck@gmail.com) | MIT OR Apache-2.0 |
 | [**argyle**](https://github.com/Blobfolio/argyle) | 0.16.0 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
 | [bitflags](https://github.com/bitflags/bitflags) | 2.13.2 | The Rust Project Developers | MIT OR Apache-2.0 |
 | [cfg-if](https://github.com/rust-lang/cfg-if) | 1.0.5 | [Alex Crichton](mailto:alex@alexcrichton.com) | MIT OR Apache-2.0 |
@@ -16,18 +16,18 @@
 | [errno](https://github.com/lambda-fairy/rust-errno) | 0.3.15 | [Chris Wong](mailto:lambda.fairy@gmail.com) and [Dan Gohman](mailto:dev@sunfishcode.online) | MIT OR Apache-2.0 |
 | [fastrand](https://github.com/smol-rs/fastrand) | 2.5.0 | [Stjepan Glavina](mailto:stjepang@gmail.com) | Apache-2.0 OR MIT |
 | [**flume**](https://github.com/zesterer/flume) | 0.12.0 | [Joshua Barretto](mailto:joshua.s.barretto@gmail.com) | Apache-2.0 OR MIT |
-| [fyi_ansi](https://github.com/Blobfolio/fyi) | 2.7.2 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
-| [**fyi_msg**](https://github.com/Blobfolio/fyi) | 2.7.2 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
-| [getrandom](https://github.com/rust-random/getrandom) | 0.4.3 | The Rand Project Developers | MIT OR Apache-2.0 |
-| [hashbrown](https://github.com/rust-lang/hashbrown) | 0.17.1 |  | MIT OR Apache-2.0 |
+| [fyi_ansi](https://github.com/Blobfolio/fyi) | 2.8.1 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
+| [**fyi_msg**](https://github.com/Blobfolio/fyi) | 2.8.1 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
+| [getrandom](https://github.com/rust-random/getrandom) | 0.4.4 | The Rand Project Developers | MIT OR Apache-2.0 |
+| [hashbrown](https://github.com/rust-lang/hashbrown) | 0.17.2 |  | MIT OR Apache-2.0 |
 | [**html5ever**](https://github.com/servo/html5ever) | 0.40.1 | The html5ever Project Developers | MIT OR Apache-2.0 |
-| [**indexmap**](https://github.com/indexmap-rs/indexmap) | 2.14.2 |  | Apache-2.0 OR MIT |
-| [libc](https://github.com/rust-lang/libc) | 0.2.191 |  | MIT OR Apache-2.0 |
+| [**indexmap**](https://github.com/indexmap-rs/indexmap) | 2.15.0 |  | Apache-2.0 OR MIT |
+| [libc](https://github.com/rust-lang/libc) | 0.2.192 |  | MIT OR Apache-2.0 |
 | [linux-raw-sys](https://github.com/sunfishcode/linux-raw-sys) | 0.12.1 | [Dan Gohman](mailto:dev@sunfishcode.online) | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
 | [lock_api](https://github.com/Amanieu/parking_lot) | 0.4.14 | [Amanieu d'Antras](mailto:amanieu@gmail.com) | MIT OR Apache-2.0 |
 | [log](https://github.com/rust-lang/log) | 0.4.35 | The Rust Project Developers | MIT OR Apache-2.0 |
 | [markup5ever](https://github.com/servo/html5ever) | 0.40.0 | The html5ever Project Developers | MIT OR Apache-2.0 |
-| [memchr](https://github.com/BurntSushi/memchr) | 2.8.3 | [Andrew Gallant](mailto:jamslam@gmail.com) and bluss | Unlicense OR MIT |
+| [memchr](https://github.com/BurntSushi/memchr) | 2.8.4 | [Andrew Gallant](mailto:jamslam@gmail.com) and bluss | Unlicense OR MIT |
 | [new_debug_unreachable](https://github.com/mbrubeck/rust-debug-unreachable) | 1.0.6 | [Matt Brubeck](mailto:mbrubeck@limpet.net) and [Jonathan Reem](mailto:jonathan.reem@gmail.com) | MIT |
 | [once_cell](https://github.com/matklad/once_cell) | 1.21.4 | [Aleksey Kladov](mailto:aleksey.kladov@gmail.com) | MIT OR Apache-2.0 |
 | [parking_lot](https://github.com/Amanieu/parking_lot) | 0.12.5 | [Amanieu d'Antras](mailto:amanieu@gmail.com) | MIT OR Apache-2.0 |
@@ -39,12 +39,12 @@
 | [precomputed-hash](https://github.com/emilio/precomputed-hash) | 0.1.1 | [Emilio Cobos Álvarez](mailto:emilio@crisal.io) | MIT |
 | [proc-macro2](https://github.com/dtolnay/proc-macro2) ⚒️ | 1.0.107 | [David Tolnay](mailto:dtolnay@gmail.com) and [Alex Crichton](mailto:alex@alexcrichton.com) | MIT OR Apache-2.0 |
 | [quote](https://github.com/dtolnay/quote) ⚒️ | 1.0.47 | [David Tolnay](mailto:dtolnay@gmail.com) | MIT OR Apache-2.0 |
-| [rustix](https://github.com/bytecodealliance/rustix) | 1.1.6 | [Dan Gohman](mailto:dev@sunfishcode.online) and [Jakub Konka](mailto:kubkon@jakubkonka.com) | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
+| [rustix](https://github.com/bytecodealliance/rustix) | 1.1.7 | [Dan Gohman](mailto:dev@sunfishcode.online) and [Jakub Konka](mailto:kubkon@jakubkonka.com) | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
 | [scopeguard](https://github.com/bluss/scopeguard) | 1.2.0 | bluss | MIT OR Apache-2.0 |
 | [signal-hook](https://github.com/vorner/signal-hook) | 0.4.6 | [Michal 'vorner' Vaner](mailto:vorner@vorner.cz) and [Thomas Himmelstoss](mailto:thimm@posteo.de) | MIT OR Apache-2.0 |
-| [signal-hook-registry](https://github.com/vorner/signal-hook) | 1.4.8 | [Michal 'vorner' Vaner](mailto:vorner@vorner.cz) and [Masaki Hara](mailto:ackie.h.gmai@gmail.com) | MIT OR Apache-2.0 |
-| [siphasher](https://github.com/jedisct1/rust-siphash) | 1.0.4 | [Frank Denis](mailto:github@pureftpd.org) | MIT OR Apache-2.0 |
-| [smallvec](https://github.com/servo/rust-smallvec) | 1.16.5 | The Servo Project Developers | MIT OR Apache-2.0 |
+| [signal-hook-registry](https://github.com/vorner/signal-hook) | 1.4.9 | [Michal 'vorner' Vaner](mailto:vorner@vorner.cz) and [Masaki Hara](mailto:ackie.h.gmai@gmail.com) | MIT OR Apache-2.0 |
+| [siphasher](https://github.com/jedisct1/rust-siphash) | 1.0.6 | [Frank Denis](mailto:github@pureftpd.org) | MIT OR Apache-2.0 |
+| [smallvec](https://github.com/smallvec/smallvec) | 1.16.7 | The Servo Project Developers | MIT OR Apache-2.0 |
 | [spin](https://github.com/mvdnes/spin-rs.git) | 0.9.9 | [Mathijs van de Nes](mailto:git@mathijs.vd-nes.nl), [John Ericson](mailto:git@johnericson.me), and [Joshua Barretto](mailto:joshua.s.barretto@gmail.com) | MIT |
 | [string_cache](https://github.com/servo/string-cache) | 0.11.0 | The Servo Project Developers | MIT OR Apache-2.0 |
 | [string_cache_codegen](https://github.com/servo/string-cache) ⚒️ | 0.11.2 | The Servo Project Developers | MIT OR Apache-2.0 |
@@ -56,7 +56,7 @@
 | [version_check](https://github.com/SergioBenitez/version_check) ⚒️ | 0.9.5 | [Sergio Benitez](mailto:sb@sergio.bz) | MIT OR Apache-2.0 |
 | [web_atoms](https://github.com/servo/html5ever) | 0.3.0 | The html5ever Project Developers | MIT OR Apache-2.0 |
 | [**write_atomic**](https://github.com/Blobfolio/write_atomic) | 0.9.0 | [Josh Stoik](mailto:josh@blobfolio.com) | WTFPL |
-| [zerocopy](https://github.com/google/zerocopy) | 0.8.63 |  | BSD-2-Clause OR Apache-2.0 OR MIT |
+| [zerocopy](https://github.com/google/zerocopy) | 0.8.66 |  | BSD-2-Clause OR Apache-2.0 OR MIT |
 
 ### Legend
 

@@ -1,6 +1,6 @@
 [package]
 name = "htminl"
-version = "0.12.0"
+version = "0.12.1"
 license = "WTFPL"
 authors = ["Josh Stoik <josh@blobfolio.com>"]
 edition = "2024"
@@ -59,7 +59,7 @@ argyle = "0.16.*"
 dactyl = "0.14.*"
 dowser = "0.19.*"
 html5ever = "0.40.*"
-indexmap = "2.14.*"
+indexmap = "2.15.*"
 write_atomic = "0.9.*"
 
 [dependencies.flume]
@@ -67,7 +67,7 @@ version = "0.12.*"
 default-features = false
 
 [dependencies.fyi_msg]
-version = "2.7.*"
+version = "2.8.*"
 features = [ "signals" ]
 
 [profile.release]
